@@ -1,0 +1,7 @@
+package com;
+
+public class WalletPayment {
+	public void makepayment() {
+		System.out.println("mkae payment from wallet payment");
+	}
+}

@@ -1,0 +1,17 @@
+package task.three;
+
+import java.util.List;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Department d1=new Department();
+		d1.setDeptid(1);
+		d1.setDeptName("it");
+		List<String> d1name=d1.getList();
+		d1name.add("riswan");
+		d1name.add("ussain");
+		
+		
+		
+	}
+}

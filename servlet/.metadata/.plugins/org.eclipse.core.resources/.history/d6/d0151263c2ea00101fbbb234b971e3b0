@@ -1,0 +1,17 @@
+package com.service;
+
+import mindrot.jbcrypt.BCry
+
+
+
+import com.db.CreateNewUser;
+
+public class SignupService {
+	public boolean signup(String username,String password,String fullname) {
+		password=org.m
+		CreateNewUser cn=new CreateNewUser();
+		
+		return cn.registerUser(username, password, fullname);
+		
+	}
+}

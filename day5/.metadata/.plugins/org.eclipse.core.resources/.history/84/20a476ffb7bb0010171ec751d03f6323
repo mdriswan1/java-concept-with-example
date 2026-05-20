@@ -1,0 +1,9 @@
+package task.one;
+
+public class EmployeeMangement {
+	public void displayEmp(Employee e) {
+		System.out.println(e.getEid());
+		System.out.println(e.getEname());
+		System.out.println(e.getSalary());
+	}
+}

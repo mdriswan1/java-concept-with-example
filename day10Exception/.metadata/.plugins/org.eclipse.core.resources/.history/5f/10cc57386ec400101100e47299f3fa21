@@ -1,0 +1,16 @@
+package assesment.product;
+
+import java.util.List;
+
+public class Catalog {
+	private List<Category> categor;ys
+
+	public List<Category> getCategory() {
+		return category;
+	}
+
+	public void setCategory(List<Category> category) {
+		this.category = category;
+	}
+	public void add
+}

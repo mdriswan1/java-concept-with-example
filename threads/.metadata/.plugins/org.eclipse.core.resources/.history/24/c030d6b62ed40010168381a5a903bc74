@@ -1,0 +1,87 @@
+package assesment2.task3;
+
+public class MainClass {
+	public static void main(String[] args) {
+
+		Employee e1 = new Employee("riswan", 20000);
+		Object lock=new Object();
+		Runnable t1 = new Runnable() {
+
+			@Override
+			public void run() {
+				
+				
+				synchronized (lock) {
+				try {
+					lock.wait();
+					System.out.println("tax for employee : " + e1.calulateTax());
+				} catch (InterruptedException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+				
+				};
+			}
+
+		};
+		
+		Runnable t2=new Runnable() {
+			
+			@Override
+			public void run() {
+				
+				e1.incrementSalary(30000);
+				
+				lock.notify();
+			}
+		};
+		
+		new Thread(t1).start();
+		new Thread(t2).start();
+	}
+}
+//package assesment2.task3;
+//
+//public interface MainClass {
+//    public static void main(String[] args) {
+//
+//        Employee e1 = new Employee("riswan", 20000);
+//        Object lock = new Object();
+//
+//        Runnable t1 = new Runnable() {
+//            @Override
+//            public void run() {
+//                synchronized (lock) {
+//                    try {
+//                        System.out.println("T1 waiting for salary increment...");
+//                        lock.wait();  // must be inside synchronized block
+//                        System.out.println("Tax for employee: " + e1.calulateTax());
+//                    } catch (InterruptedException e) {
+//                        e.printStackTrace();
+//                    }
+//                }
+//            }
+//        };
+//
+//        Runnable t2 = new Runnable() {
+//            @Override
+//            public void run() {
+//                synchronized (lock) {
+//                    e1.incrementSalary(30000);
+//                    System.out.println("T2 incremented salary, notifying...");
+//                    lock.notify();  // must be inside synchronized block
+//                }
+//            }
+//        };
+//
+//        new Thread(t1).start();
+//        try {
+//            Thread.sleep(100);   // ensure t1 starts waiting before t2 notifies
+//        } catch (InterruptedException e) {
+//            e.printStackTrace();
+//        }
+//
+//        new Thread(t2).start();
+//    }
+//}
+

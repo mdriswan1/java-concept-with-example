@@ -1,0 +1,14 @@
+package training5.account;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Account a1=new Account("78977862","riswan", 1000);
+		Account a2=new Account("78977862","riswan", 1000);
+//		System.out.println(a2.getAccount_no().equals(a2.getAccount_no()));
+		System.out.println(a1.equals(a2));
+		Account a3=new Account("7897786256","riswannn", 100000);
+		a1=a3;
+		System.out.println(a1);
+		
+	}
+}

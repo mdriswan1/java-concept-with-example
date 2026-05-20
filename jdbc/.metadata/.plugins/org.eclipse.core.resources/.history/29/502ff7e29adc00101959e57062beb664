@@ -1,0 +1,43 @@
+package jdbc.start;
+
+import java.sql.Connection;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class Pagination {
+	public static void main(String[] args) {
+		int rowsPerPage=5;
+		try(Connection conn=CreateConnection.getConnection()){
+			int totalRRows=getTotalPage(conn);
+			int numberOffPages=(totalRRows%rowsPerPage)+1;
+			for(int i=0;i<=numberOffPages;i++) {
+				showData(conn,i,rowsPerPage);
+			}
+			
+		}catch (SQLException e) {
+			// TODO: handle exception
+		}
+	}
+
+	private static int getTotalPage(Connection con) {
+		int totalRows = 0;
+		try (Statement st = con.createStatement()) {
+			String sql = "select count(*) as count from emlpoyee";
+			ResultSet rs = st.executeQuery(sql);
+			while (rs.next()) {
+				totalRows = rs.getInt("count");
+			}
+			System.out.println("totals rows : " + totalRows);
+		} catch (SQLException e) {
+			// TODO: handle exception
+		}
+		return totalRows;
+	}
+
+	private static void shoeData(Connection con,int pageNumber,int rowPerPage) {
+		throws SQLException{
+			
+		}
+	}
+}

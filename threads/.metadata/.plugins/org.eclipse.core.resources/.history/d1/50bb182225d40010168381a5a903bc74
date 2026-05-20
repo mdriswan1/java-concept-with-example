@@ -1,0 +1,11 @@
+package assesment2.task2;
+
+public class FileLogWriter implements LogWriter{
+
+	@Override
+	public void writeLog(String message) {
+		// TODO Auto-generated method stub
+		
+	}
+	 
+}

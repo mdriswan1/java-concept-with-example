@@ -1,0 +1,5 @@
+package endtoend;
+
+public interface PaymentProcessor {
+	
+}

@@ -1,0 +1,8 @@
+package task.realworld;
+
+import java.util.List;
+
+public class Hotel {
+	private List<Reservation> reservation;
+	
+}

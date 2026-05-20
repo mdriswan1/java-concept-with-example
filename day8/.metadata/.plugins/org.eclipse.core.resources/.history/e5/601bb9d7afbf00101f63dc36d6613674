@@ -1,0 +1,10 @@
+package day8t.recordclass;
+
+public record AccountRecord(String accountNumber,String accountHolderName,String dateOfBirth) {
+		public AccountRecord{
+			if(accountNumber==null || accountNumber.isBlank()) {
+				throw new IllegalArgumentException("Account number cannot be null or empty");
+			}
+		}
+
+}

@@ -1,0 +1,10 @@
+INDEX VERSION 1.134+C:\Users\Vastpro-6\Desktop\trainig\day10Exception\.metadata\.plugins\org.eclipse.jdt.core
+2608086508.index
+1536366288.index
+3838946566.index
+1865797976.index
+2958781194.index
+4040169706.index
+971511421.index
+132503517.index
+3046325462.index

@@ -1,0 +1,10 @@
+package taskday2;
+
+public class LocalVariable {
+	public static void main(String[] args) {
+		var discount=5.5;
+		var total_items=100;
+		System.out.println(((Object)discount).getClass().getSimpleName());
+		System.out.println(((Object)total_items).getClass().getSimpleName());
+	}
+}

@@ -1,0 +1,27 @@
+package task.realworld;
+
+public class Reservation {
+	private String guestName;
+	private String roomTyoe;
+	private String duration;
+	private double totalCost;
+	
+	
+	
+	
+	public static class BuildRes{
+		private String guestName;
+		private String roomTyoe;
+		private String duration;
+		private double totalCost;
+		public BuildRes(String guestName) {
+			super();
+			this.guestName = guestName;
+		}
+		
+		
+		
+		
+		
+	}
+}

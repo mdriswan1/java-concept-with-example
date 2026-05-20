@@ -1,0 +1,10 @@
+package exception.log;
+
+;
+import org.apache.logging.log4j.Logger;
+
+public class ValidateService {
+	private static final Logger logger=LogManager.getLogger(ValidateService.class)
+	
+	
+}

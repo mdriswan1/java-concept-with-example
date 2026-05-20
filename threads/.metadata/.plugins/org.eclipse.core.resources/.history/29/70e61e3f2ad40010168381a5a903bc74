@@ -1,0 +1,35 @@
+package assesment2.task3;
+
+public interface MainClass {
+	public static void main(String[] args) {
+
+		Employee e1 = new Employee("riswan", 20000);
+		Object lock=new Object();
+		Runnable t1 = new Runnable() {
+
+			@Override
+			public void run() {
+
+				Thread thread = new Thread();
+				try {
+					 synchronized(lock) {
+		                    try {
+		                        lock.wait();  // wait for notification
+		                        System.out.println("tax for employee : " + e1.calulateTax());
+		                    } catch (InterruptedException e) {
+		                        e.printStackTrace();
+		
+		};
+		
+		Runnable t2=new Runnable() {
+			
+			@Override
+			public void run() {
+				Thread t=new Thread();
+				e1.incrementSalary(30000);
+				t1.notify();
+				
+			}
+		};
+	}
+}

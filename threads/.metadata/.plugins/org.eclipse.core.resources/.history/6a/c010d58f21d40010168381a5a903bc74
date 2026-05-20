@@ -1,0 +1,25 @@
+package assesment2.task1;
+
+import java.util.Scanner;
+
+public class MainClass {
+	
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String email=sc.nextLine();
+		String password=sc.nextLine();
+		try {
+			User u1=new  User(email, password);
+			
+			
+			
+		}catch (InvalidEmailException e) {
+			// TODO: handle exception
+			System.out.println(e.getMessage());
+		}catch (WeakPasswordException e) {
+			// TODO: handle exception
+			System.out.println(e.getMessage());
+		}
+		
+	}
+}

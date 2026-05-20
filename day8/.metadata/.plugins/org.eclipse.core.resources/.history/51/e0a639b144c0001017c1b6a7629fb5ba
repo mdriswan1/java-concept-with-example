@@ -1,0 +1,27 @@
+package task;
+
+public class ConfigManager {
+	private String url;
+	private String port;
+	private String environment;
+	
+	private static ConfigManager instance;
+
+	
+	public static ConfigManager getInstance() {
+		if(instance ==null) {
+			
+		}
+	}
+
+
+	public ConfigManager(String url, String port, String environment) {
+	
+		this.url = url;
+		this.port = port;
+		this.environment = environment;
+	}
+	
+	
+	
+}

@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Vastpro-6\Desktop\trainig\functionalprogramming\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+497992786.index
+2958781194.index

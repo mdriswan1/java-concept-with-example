@@ -1,0 +1,7 @@
+package task.association_aggregration;
+
+import java.util.List;
+
+public class Hospital {
+	private List<Doctor>
+}

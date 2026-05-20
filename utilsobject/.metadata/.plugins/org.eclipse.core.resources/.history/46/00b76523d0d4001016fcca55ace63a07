@@ -1,0 +1,25 @@
+package properties;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class PropertyFile {
+	public static void main(String[] args) {
+		try {
+			Properties props=new Properties();
+			FileInputStream fis=new FileInputStream("app.properties");
+			props.load(fis);
+			fis.close();
+			
+			
+			System.out.println("app name : "+props.getProperty("app.name"));
+			System.out.println("versio : "+props.getProperty("app.version"));
+			System.out.println("author : "+props.getProperty("app.auhtor"));
+			
+			System.out.println("\nDatabase URL : "+props.getProperty("db.url"));
+			System.out.println("DB userName : "+props.getProperty("db.user"));
+		}catch (Exception e) {
+			// TODO: handle exception
+		}
+	}
+}

@@ -1,0 +1,7 @@
+package task.compositon.record;
+
+import java.util.List;
+
+public class Order {
+	List<Orderitem> items;
+}

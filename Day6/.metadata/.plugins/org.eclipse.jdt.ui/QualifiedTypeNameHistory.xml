@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="training.day6.A"/>
+    <fullyQualifiedTypeName name="training.day6.B"/>
+    <fullyQualifiedTypeName name="java.time.temporal.TemporalAmount"/>
+    <fullyQualifiedTypeName name="bank.DebitCard"/>
+    <fullyQualifiedTypeName name="bank.CreditCard"/>
+    <fullyQualifiedTypeName name="bank.Craaaa"/>
+    <fullyQualifiedTypeName name="bank.CardVerification"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="com.bank.Account"/>
+    <fullyQualifiedTypeName name="com.bank.Banking"/>
+    <fullyQualifiedTypeName name="com.bank.CurrentAccount"/>
+    <fullyQualifiedTypeName name="com.bank.SavingAccount"/>
+    <fullyQualifiedTypeName name="task.BonusEligibility"/>
+    <fullyQualifiedTypeName name="task.Payable"/>
+    <fullyQualifiedTypeName name="java.lang.Comparable"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="java.util.EnumMap"/>
+    <fullyQualifiedTypeName name="task.EmployeeUtility"/>
+    <fullyQualifiedTypeName name="task.PermanentEmployee"/>
+    <fullyQualifiedTypeName name="task.ContractEmployee"/>
+    <fullyQualifiedTypeName name="task.Manager"/>
+    <fullyQualifiedTypeName name="task.Employee"/>
+    <fullyQualifiedTypeName name="bank.BankCard"/>
+    <fullyQualifiedTypeName name="bank.CardFactory"/>
+</qualifiedTypeNameHistroy>

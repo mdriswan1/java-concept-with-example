@@ -1,0 +1,10 @@
+package task.six;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Contract c1=new Contract();
+		c1.setEid(1);
+		c1.setName("riswan");
+		c1.setSal(77865);
+	}
+}

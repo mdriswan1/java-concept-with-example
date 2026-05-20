@@ -1,0 +1,30 @@
+package assesment2.task3;
+
+public interface MainClass {
+	public static void main(String[] args) {
+		
+		
+		Employee e1=new Employee("riswan", 20000);
+		
+		Runnable t1=new Runnable(){
+
+			@Override
+			public void run() {
+				
+				Thread thread = new Thread();
+				try {
+					thread.wait();
+				System.out.println("tax for employee : "+e1.calulateTax());	
+					
+				} catch (InterruptedException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+				
+				
+				
+			}
+			
+		};
+	}
+}

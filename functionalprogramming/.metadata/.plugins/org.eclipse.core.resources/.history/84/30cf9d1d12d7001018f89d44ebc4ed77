@@ -1,0 +1,8 @@
+package functionalprog.basic;
+
+public class Snippet {
+	public static void main(String[] args) {
+		e.getFirstName()+" "+e.getLastname()
+	}
+}
+

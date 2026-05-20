@@ -1,0 +1,12 @@
+package day8t.composition;
+
+public class Bank {
+	private String name;
+	private Address address;
+	public Bank(String name, String street,String city) {
+		super();
+		this.name = name;
+		new Address(Street, city);
+	}
+	
+}

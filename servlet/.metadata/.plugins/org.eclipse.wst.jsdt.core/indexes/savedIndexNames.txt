@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\Vastpro-6\Desktop\trainig\servlet\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3865713518.index
+996834086.index
+2729210560.index
+164563480.index
+1612492230.index
+3028826882.index
+3287960374.index

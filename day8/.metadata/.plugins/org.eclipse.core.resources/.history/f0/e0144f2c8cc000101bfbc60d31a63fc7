@@ -1,0 +1,14 @@
+package task.realworld;
+
+public class HotelConfig {
+	
+	private static HotelConfig instance; 
+	
+	private String name;
+	private String city;
+	
+	
+	public static void getInstance() {
+		
+	}
+}

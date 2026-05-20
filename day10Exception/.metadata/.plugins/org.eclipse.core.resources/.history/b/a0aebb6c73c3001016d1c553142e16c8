@@ -1,0 +1,9 @@
+package exception;
+
+public class Myresource implements AutoCloseable{
+	public void method1() {
+		System.out.println("hi this is mehtod");
+	}
+	
+	
+}

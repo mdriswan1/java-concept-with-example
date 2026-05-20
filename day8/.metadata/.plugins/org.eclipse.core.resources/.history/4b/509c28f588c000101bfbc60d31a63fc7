@@ -1,0 +1,11 @@
+package task.association_aggregration;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Hospital h1=new Hospital();
+		Doctor d1=new Doctor("riswan");
+		
+		
+		Patient p1=new Patient("ussain");
+	}
+}

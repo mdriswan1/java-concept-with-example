@@ -1,0 +1,6 @@
+package assesment2.task1;
+
+public class User {
+	private String email;
+	private String password; 
+}

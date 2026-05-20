@@ -1,0 +1,18 @@
+package training.day6;
+
+public class MethodOverLoad {
+	public static void method(double d) {
+		System.out.println("double "+d);
+	}
+	public static void method(float d) {
+		System.out.println("float "+d);
+	}
+	public static void method(short d) {
+		System.out.println("short "+d);
+	}
+	
+	
+	public static void main(String[] args) {
+		method(8.8);
+	}
+}

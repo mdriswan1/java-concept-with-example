@@ -1,0 +1,6 @@
+package com.util;
+
+public class Product {
+	private String id;
+	private 
+}

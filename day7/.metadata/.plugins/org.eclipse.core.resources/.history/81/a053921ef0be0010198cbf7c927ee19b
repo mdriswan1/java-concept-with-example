@@ -1,0 +1,8 @@
+package transport;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Transport t=TransportFactory.gettransport();
+		t.delivery();
+	}
+}

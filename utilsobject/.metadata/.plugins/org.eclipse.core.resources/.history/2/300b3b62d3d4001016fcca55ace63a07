@@ -1,0 +1,28 @@
+package utility;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class CollectionsUtility {
+	public static void main(String[] args) {
+		List<String> list=new ArrayList<String>();
+		list.add("orange");
+		list.add("banana");
+		list.add("apple");
+		list.add("mango");
+		list.add("banamna");
+		
+		System.out.println("orginal list "+list);
+//		Collections.sort(list);
+		System.out.println("\nafter sorting "+list);
+		int index=Collections.binarySearch(list, "dragon");
+		System.out.println("index of apple "+index);
+		
+		int index2=Collections.binarySearch(list, "guava");
+		System.out.println(index2);
+		
+		
+		Collections.reverse(list);
+	}
+}

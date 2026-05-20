@@ -1,0 +1,12 @@
+package training5.account;
+
+public class CurrentAccount extends Account{
+	public CurrentAccount(String account_no, String name, double balance) {
+		super(account_no, name, balance);
+		// TODO Auto-generated constructor stub
+	}
+
+	private double  limit_draft=5000;
+
+	
+}

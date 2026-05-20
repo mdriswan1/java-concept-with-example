@@ -1,0 +1,19 @@
+package functionalprog.basic;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.function.Predicate;
+
+public class WrapException {
+	public static void main(String[] args) {
+		Predicate<String> fileExists=filename->{
+			try {
+				return Files.exists(Path.of(filename));
+			}catch (Exception e) {
+				// TODO: handle exception
+				e.printStackTrace();
+				return false;
+			}
+		};
+	}
+}

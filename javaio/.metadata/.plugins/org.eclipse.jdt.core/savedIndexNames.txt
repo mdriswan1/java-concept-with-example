@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\Vastpro-6\Desktop\trainig\javaio\.metadata\.plugins\org.eclipse.jdt.core
+2423542074.index
+2958781194.index
+441965580.index
+3617278337.index
+1865797976.index

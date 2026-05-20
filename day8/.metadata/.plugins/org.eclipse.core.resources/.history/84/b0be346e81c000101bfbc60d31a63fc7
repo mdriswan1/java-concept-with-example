@@ -1,0 +1,9 @@
+package task.combining;
+
+import task.combining.AppSetting.Builders;
+
+public class MainClass {
+	public static void main(String[] args) {
+		AppSetting b=new Builders().fontSize("12px").language("english").theme("black").build();
+	}
+}

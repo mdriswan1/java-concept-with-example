@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="javax.management.InstanceAlreadyExistsException"/>
+    <fullyQualifiedTypeName name="task.ConfigManager"/>
+    <fullyQualifiedTypeName name="task.record.OrderRecord"/>
+    <fullyQualifiedTypeName name="java.lang.Boolean"/>
+    <fullyQualifiedTypeName name="java.time.format.DateTimeFormatterBuilder"/>
+    <fullyQualifiedTypeName name="task.employee.Employee.Builder"/>
+    <fullyQualifiedTypeName name="task.course.Student"/>
+    <fullyQualifiedTypeName name="task.course.course"/>
+    <fullyQualifiedTypeName name="task.employee.Employee"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="task.aggregation.Department"/>
+    <fullyQualifiedTypeName name="task.aggregation.Employee"/>
+    <fullyQualifiedTypeName name="task.compositon.Book"/>
+    <fullyQualifiedTypeName name="task.compositon.Library"/>
+    <fullyQualifiedTypeName name="task.combining.AppSetting.Builder"/>
+    <fullyQualifiedTypeName name="task.combining.AppSetting.Builders"/>
+    <fullyQualifiedTypeName name="task.combining.AppSetting"/>
+    <fullyQualifiedTypeName name="task.association_aggregration.Hospital"/>
+    <fullyQualifiedTypeName name="task.association_aggregration.Patient"/>
+    <fullyQualifiedTypeName name="task.association_aggregration.Doctor"/>
+    <fullyQualifiedTypeName name="task.compositon.record.Order"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="task.compositon.record.Orderitem"/>
+    <fullyQualifiedTypeName name="task.realworld.HotelConfig"/>
+    <fullyQualifiedTypeName name="task.realworld.Reservation.BuildRes"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="task.realworld.Reservation"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+</qualifiedTypeNameHistroy>

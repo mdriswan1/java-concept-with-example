@@ -1,0 +1,9 @@
+package training5.account;
+
+public class MainClass {
+	public static void main(String[] args) {
+		SavingAccount s1=new SavingAccount("88978763", "riswan", 10000, 1000);
+		ProcessAccount ps=new ProcessAccount();
+		ps.disPlayAcccountInfo(s1);
+	}
+}

@@ -1,0 +1,7 @@
+package task;
+
+public interface Payable {
+	public default void processPayment(double amount) {
+		
+	}
+}

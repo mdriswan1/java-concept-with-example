@@ -1,0 +1,8 @@
+package task.four;
+
+public class Employee {
+	private String name;
+	private int eid;
+	private double sal;
+	
+}

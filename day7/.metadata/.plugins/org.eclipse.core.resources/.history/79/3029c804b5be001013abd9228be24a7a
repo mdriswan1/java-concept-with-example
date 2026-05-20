@@ -1,0 +1,7 @@
+package interfacee.M;
+
+public class OPerations implements SecureCard{
+	void method1() {
+		System.out.println("testing");
+	}
+}

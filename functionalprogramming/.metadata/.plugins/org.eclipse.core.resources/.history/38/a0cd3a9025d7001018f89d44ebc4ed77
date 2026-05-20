@@ -1,0 +1,28 @@
+package higherOerderfunction;
+
+import java.util.function.Function;
+
+public class HigherOrderFunc {
+
+	public double applyOperation(int n, Function<Integer, Double> func) {
+		return func.apply(n);
+	}
+
+	public Function<Integer, Integer> multiplier(int factor) {
+		return n -> n * factor;
+	}
+
+	public static void main(String[] args) {
+		HigherOrderFunc h = new HigherOrderFunc();
+
+		double x = h.applyOperation(100, (a) -> Math.sqrt(a));
+		double y = h.applyOperation(100, Math::sqrt);
+
+		double z = h.applyOperation(10, (a) -> a * 10.0);
+		
+		Function<Integer, Integer> mut=h.multiplier(10);
+		mut.apply(5);
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package assesment.hospital;
+
+public class AppoinmentSlot {
+	private Pateint patient;
+}

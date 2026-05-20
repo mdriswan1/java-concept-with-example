@@ -1,0 +1,20 @@
+package task.six;
+
+public class PermanentEmp  extends Employee{
+	private double bonus;
+
+	public double getBonus() {
+		return bonus;
+	}
+
+	public void setBonus(double bonus) {
+		this.bonus = bonus;
+	}
+
+	@Override
+	public String toString() {
+		return "PermanentEmp [bonus=" + bonus + "]";
+	}
+	
+	
+}

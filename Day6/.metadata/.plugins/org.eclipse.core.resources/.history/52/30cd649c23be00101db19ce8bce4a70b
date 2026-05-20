@@ -1,0 +1,16 @@
+package task;
+
+public class EmployeeUtility {
+	public void displayEmployeeDetails(Employee e) {
+		if(e instanceof PermanentEmployee) {
+			PermanentEmployee p1=(PermanentEmployee)e;
+			System.out.println("Employeee id :"+p1.getEmpid());
+			System.out.println("Employee name :"+p1.getName());
+			System.out.println("Employeee sal :"+p1.getSal());
+			System.out.println("Employeee Bonus :"+p1.getBonus());
+		}else(e instanceof ContractEmployee){
+			ContractEmployee c1=(ContractEmployee)e;
+			
+		}
+	}
+}

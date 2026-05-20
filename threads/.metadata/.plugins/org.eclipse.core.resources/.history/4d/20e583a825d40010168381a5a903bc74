@@ -1,0 +1,26 @@
+package assesment2.task2;
+
+import java.io.BufferedWriter;
+import java.io.FileOutputStream;
+
+public class FileLogWriter extends Thread implements LogWriter{
+
+	@Override
+	public void writeLog(String message) {
+		try(FileOutputStream fos=new FileOutputStream(new BufferedWriter ("files/log.txt",true))){
+			
+		}catch (LogWriterException e) {
+			// TODO: handle exception
+			
+		}
+		
+	}
+	 public FileLogWriter() {
+		// TODO Auto-generated constructor stub
+	}
+	 @Override
+	public void run() {
+		
+	}
+	 
+}

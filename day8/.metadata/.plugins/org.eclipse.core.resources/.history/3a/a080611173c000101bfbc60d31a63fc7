@@ -1,0 +1,19 @@
+package task.course;
+
+import java.util.List;
+
+public class Student {
+	private String name;
+	private int stdid;
+	private List<course> courses;
+	public Student(String name, int stdid, List<course> courses) {
+		super();
+		this.name = name;
+		this.stdid = stdid;
+		this.courses = courses;
+	}
+	public void addStudent(Student stu) {
+		courses.add(stu);
+	}
+	
+}

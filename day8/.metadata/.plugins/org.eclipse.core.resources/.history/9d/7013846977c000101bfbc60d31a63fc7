@@ -1,0 +1,6 @@
+package task.compositon;
+
+public class Book {
+	private String name;
+	private int id;
+}

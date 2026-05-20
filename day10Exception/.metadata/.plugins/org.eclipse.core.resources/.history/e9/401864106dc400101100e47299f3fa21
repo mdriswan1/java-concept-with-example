@@ -1,0 +1,7 @@
+package assesment.product;
+
+import java.util.List;
+
+public class Category {
+	List<Product> products;
+}

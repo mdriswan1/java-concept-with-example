@@ -1,0 +1,15 @@
+package methodreference;
+
+import java.util.function.Function;
+
+public class MethodRef {
+	public static void main(String[] args) {
+		
+		Function<String, String> upper=(s)->s.toUpperCase();
+		
+		System.out.println(upper.apply("welcome"));
+		
+		Function<String, String> upper2=String::toUpperCase;
+		System.out.println(upper2.apply("vastpro"));
+	}
+}

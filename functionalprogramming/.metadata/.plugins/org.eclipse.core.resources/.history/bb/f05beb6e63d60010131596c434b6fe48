@@ -1,0 +1,49 @@
+package functionalprog.basic;
+
+import java.util.function.BiFunction;
+import java.util.function.Function;
+
+public class Employee {
+	private String firstName;
+	private String lastname;
+	private int deptID;
+	private double salary;
+
+	public String getFirstName() {
+		return firstName;
+	}
+
+	public String getLastname() {
+		return lastname;
+	}
+
+	public int getDeptID() {
+		return deptID;
+	}
+
+	public double getSalary() {
+		return salary;
+	}
+
+	public Employee(String firstName, String lastname, int deptID, double salary) {
+		this.firstName = firstName;
+		this.lastname = lastname;
+		this.deptID = deptID;
+		this.salary = salary;
+	}
+	
+	public static void main(String[] args) {
+		Employee e1=new Employee("mohamed", "riswan", 101, 589098);
+		String greet=" welcome";
+		Function<Employee, String> concat=(e2)->e2.firstName+" ".concat(e2.lastname);
+		
+		BiFunction<Employee, String, String> greetwithname=(emp,grt)->{
+			 grt=grt+"mr";
+			 return grt+" "+emp.getFirstName()+ " "+emp.getLastname();
+		};
+		System.out.println(concat.apply(e1));
+		
+		System.out.println(greetwithname.apply(e1, greet));
+	}
+
+}

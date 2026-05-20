@@ -1,0 +1,59 @@
+package task.combining;
+
+public class AppSetting {
+	private AppSetting instance;
+	private String theme;
+	private String fontSize;
+	private String language;
+	
+	public AppSetting  getInstance(Builder build) {
+		if(instance==null) {
+			return instance=new AppSetting(build);
+		}
+		System.out.println("already object present");
+		return instance;
+	}
+	
+	
+	
+	
+	public AppSetting(Builder build) {
+		
+		
+		this.theme = build.theme;
+		this.fontSize = build.fontSize;
+		this.language = build.language;
+	}
+
+
+
+
+	public static class Builder{
+		private String theme;
+		private String fontSize;
+		private String language;
+		public Builder() {
+			
+		}
+		
+		public Builder theme(String theme) {
+			this.theme=theme;
+			return this;
+		}
+		
+		public Builder fontSize(String fontSize) {
+			this.fontSize=fontSize;
+			return this;
+		}
+		
+		public Builder language(String language) {
+			this.language=language;
+			return this;
+		}
+		
+		public AppSetting build() {
+			return new AppSetting(this);
+		}
+		
+	}
+}

@@ -1,0 +1,20 @@
+package com;
+
+public class PaymentProcessor implements PaymentMode{
+	
+	
+	
+	public PaymentProcessor(CreditCardPayment c) {
+		super();
+		this.c = c;
+	}
+
+	CreditCardPayment c=new CreditCardPayment();
+
+	@Override
+	public void makePayment() {
+		System.out.println("this payment from Payment processor");
+		
+	}
+	
+}

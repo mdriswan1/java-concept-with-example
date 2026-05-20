@@ -1,0 +1,28 @@
+package training9.builder;
+
+public class Person {
+	private String name;
+	private String email;
+	private int age;
+	private String proffession;
+	private String hobby;
+	private Person(Builder build) {
+		this.age=build.age;
+		this.name=build.name;
+		this.email=build.email;
+		this.hobby=build.hobby;
+		this.proffession=build.proffession;
+	}
+	
+	public static class Builder{
+		private String name;
+		private String email;
+		private int age;
+		private String proffession;
+		private String hobby;
+		
+		
+		
+	}
+	
+}

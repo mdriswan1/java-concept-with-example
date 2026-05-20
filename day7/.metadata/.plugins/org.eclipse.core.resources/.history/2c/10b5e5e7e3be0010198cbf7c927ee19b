@@ -1,0 +1,6 @@
+package com;
+
+public class PaymentProcessor {
+	CreditCardPayment c=new CreditCardPayment();
+	c.
+}

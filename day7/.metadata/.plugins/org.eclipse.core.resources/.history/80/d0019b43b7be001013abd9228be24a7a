@@ -1,0 +1,11 @@
+package interfacee.M;
+
+import java.lang.annotation.Annotation;
+
+public class OPerations implements SecureCard{
+	void method1() {
+		System.out.println("testing");
+	}
+
+
+}

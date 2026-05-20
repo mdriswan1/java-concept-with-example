@@ -1,0 +1,12 @@
+package task;
+
+public class MainClass {
+	public static void main(String[] args) {
+		ConfigManager cf1=ConfigManager.getInstance("jdbc:mysql://localhost:3306", "3306", "mysql");
+		ConfigManager cf2=ConfigManager.getInstance("jdbc:mysql://localhost:8080", "8080", "spring");
+		
+		System.out.println(cf1);
+		System.out.println(cf2);
+		
+	}
+}

@@ -1,0 +1,15 @@
+package com.service;
+
+import java.sql.SQLException;
+
+import com.db.Login;
+import org.mindrot.jbcrypt.BCrypt;
+
+public class LoginService {
+	public static boolean validate(String username,String password) throws ClassNotFoundException, SQLException {
+		return BCrypt.checkpw(password, Login.checkLogin(username, password));
+		System.out.println(password);
+		
+		
+	}
+}

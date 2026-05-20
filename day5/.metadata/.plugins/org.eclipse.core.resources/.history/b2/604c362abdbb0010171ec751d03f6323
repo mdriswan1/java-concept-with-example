@@ -1,0 +1,38 @@
+package task.three;
+
+import java.util.List;
+
+public class Department {
+	private int  deptid;
+	private String deptName;
+	private List<Department> list;
+	
+	
+	public void addEmp(Department dept) {
+		list.add(dept);
+	}
+	
+	
+	
+	
+	
+	public List<Department> getList() {
+		return list;
+	}
+	public void setList(List<Department> list) {
+		this.list = list;
+	}
+	public int getDeptid() {
+		return deptid;
+	}
+	public void setDeptid(int deptid) {
+		this.deptid = deptid;
+	}
+	public String getDeptName() {
+		return deptName;
+	}
+	public void setDeptName(String deptName) {
+		this.deptName = deptName;
+	}
+	
+}

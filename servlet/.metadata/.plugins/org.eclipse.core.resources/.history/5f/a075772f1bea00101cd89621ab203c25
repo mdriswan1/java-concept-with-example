@@ -1,0 +1,7 @@
+package dao;
+
+public class NewUser {
+	public NewUser() {
+		// TODO Auto-generated constructor stub
+	}
+}

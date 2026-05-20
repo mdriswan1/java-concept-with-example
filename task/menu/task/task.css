@@ -1,0 +1,46 @@
+.button:hover{
+    background-color: aquamarine;
+    transition: all 3s;
+}
+
+.card:hover{
+    transition: all .5s;
+    transform: scale(1.1) ;
+    background-color: green;
+    color: black;
+    height: 200px;
+    width: 200px;
+}
+
+.hidden{
+     height: 200px;
+    width: 200px;
+   visibility: hidden;
+}
+
+.hidden:hover{
+    transition: all 1s;
+     height: 200px;
+    width: 200px;
+    background-color: yellow;
+    color: black;
+    visibility: visible;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: orange;
+}
+.box:hover{
+    transition:all 1.5s;
+    width: 300px;
+}
+
+.border{
+    height: 100px;
+    width: 200px;
+}
+.border:hover{
+     transition:all 1.5s;
+    border: 2px solid black;
+}

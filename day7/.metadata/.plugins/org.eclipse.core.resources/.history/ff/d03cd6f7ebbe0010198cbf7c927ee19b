@@ -1,0 +1,16 @@
+package logger;
+
+public class Logger {
+
+	 private static Logger log;
+	 
+	 private static Logger getInstance(Logger logger) {
+		 if(log!=null) {
+			 System.out.println("object created");
+			 return new Logger();
+		 }
+		 return log;
+	 }
+	 
+	
+}

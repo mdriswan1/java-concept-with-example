@@ -1,0 +1,22 @@
+package bank;
+
+public class DebitCard extends BankCard{
+	private double accountBalance;
+
+	public DebitCard(String cardNO, String cardHolder, String bankName, double accountBalance) {
+		super(cardNO, cardHolder, bankName);
+		this.accountBalance = accountBalance;
+	}
+	
+	@Override
+	public void makePayment(double amount) {
+		// TODO Auto-generated method stub
+		if(amount<=accountBalance) {
+			accountBalance-=amount;
+			System.out.println("debit crad payment successful");
+		}else {
+			System.out.println("insufficient balance");
+		}
+		
+	}
+}

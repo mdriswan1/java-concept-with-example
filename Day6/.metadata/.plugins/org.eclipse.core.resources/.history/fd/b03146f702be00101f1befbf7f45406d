@@ -1,0 +1,9 @@
+package bank;
+
+public interface CardVerification {
+	public boolean verifyCard(String cardNumber);
+	public void showCardType();
+	
+	
+	
+}

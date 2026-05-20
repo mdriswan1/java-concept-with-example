@@ -1,0 +1,37 @@
+package methodreference;
+
+import java.util.function.BiFunction;
+import java.util.function.Consumer;
+import java.util.function.Function;
+import java.util.function.Predicate;
+
+public class MethodRef {
+	public static void main(String[] args) {
+		
+		Function<String, String> upper=(s)->s.toUpperCase();
+		
+		System.out.println(upper.apply("welcome"));
+		
+		Function<String, String> upper2=String::toUpperCase;
+		System.out.println(upper2.apply("vastpro"));
+		
+		Function<String, Integer> func=s->s.length();
+		Function<String, Integer> func2=String::length;
+		
+		Consumer<String> printer=s->System.out.println(s);
+		
+		Consumer<String> printer2=System.out::println;
+		printer2.accept("heloo");
+		
+		Predicate<String> isEmpty=s->s.isEmpty();
+		isEmpty=String::isEmpty;
+		
+		Function<Double, Double> sqrt=x->Math.sqrt(x);
+		sqrt=Math::sqrt;
+		sqrt.apply(24.0);
+		
+		BiFunction<Integer, Integer, Integer> maxFunc=(a,b)->Math.max(a, b);
+		maxFunc=Math:max;
+		
+	}
+}

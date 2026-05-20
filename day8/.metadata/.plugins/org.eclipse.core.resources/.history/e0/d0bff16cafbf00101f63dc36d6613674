@@ -1,0 +1,8 @@
+package day8t.recordclass;
+
+public class MainClass {
+	public static void main(String[] args) {
+		AccountRecord ac=new AccountRecord("86876","riswan","13-10-2002");
+		System.out.println(ac.accountHolderName( ));
+	}
+}

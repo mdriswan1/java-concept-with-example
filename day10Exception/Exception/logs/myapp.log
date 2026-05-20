@@ -1,0 +1,2 @@
+19/11/2025 11:02:54 INFO  AgeValidate - must should be 18 by info
+19/11/2025 11:02:54 ERROR AgeValidate - exception.custom.InvalidAgeException: riswan voter age must should be 18

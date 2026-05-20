@@ -1,0 +1,7 @@
+package transport;
+
+public class TransportFactory {
+	public static Transport gettransport(String type) {
+		
+	}
+}

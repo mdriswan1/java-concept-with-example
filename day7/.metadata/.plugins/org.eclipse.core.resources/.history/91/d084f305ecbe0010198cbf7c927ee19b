@@ -1,0 +1,5 @@
+package logger;
+
+public class MainClass {
+	Logger l1=new Logger()
+}

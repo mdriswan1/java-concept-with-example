@@ -1,0 +1,5 @@
+package exception.chaning;
+
+public class Myexception {
+
+}

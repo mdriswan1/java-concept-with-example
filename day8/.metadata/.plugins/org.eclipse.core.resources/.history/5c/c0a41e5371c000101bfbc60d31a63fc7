@@ -1,0 +1,29 @@
+package task;
+
+import task.employee.Employee;
+import task.employee.Employee.Builder;
+import task.record.OrderRecord;
+
+public class MainClass {
+	public static void main(String[] args) {
+		ConfigManager cf1=ConfigManager.getInstance("jdbc:mysql://localhost:3306", "3306", "mysql");
+		ConfigManager cf2=ConfigManager.getInstance("jdbc:mysql://localhost:8080", "8080", "spring");
+		
+		System.out.println(cf1);
+		System.out.println(cf2);
+		
+		OrderRecord or1=new OrderRecord("r101", "phone",20000 );
+		OrderRecord or2=new OrderRecord("r102", "laptop",50000 );
+		System.out.println(or1);
+		System.out.println(or2);
+		
+		System.out.println(or1.hashCode());
+		System.out.println(or2.hashCode());
+		System.out.println(or1.equals(or2));
+		
+		
+		Employee em1=new  Builder(1, "riswan").department("it").designation("software engineer").build();
+		
+		
+	}
+}

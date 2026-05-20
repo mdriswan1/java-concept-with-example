@@ -1,0 +1,66 @@
+package array;
+
+import javax.naming.directory.SearchControls;
+
+public class Array2 {
+	private int[]arr;
+	private int size;
+	private int capacity;
+	
+	Array2(int capacity){
+		this.capacity=capacity;
+		size=0;
+		arr=new int[capacity];
+		
+	}
+	
+	
+	boolean insert(int index,int element) {
+		if(index >size ||index < 0||size>=capacity ) {
+			System.out.println("invalid index to insert");
+			return false;
+		}
+		
+		for(int i=size;i>index;i--) {
+			arr[i]=arr[i-1];
+		}
+		arr[index]=element;
+		System.out.println("element inserted..."+element);
+		size++;
+		return true;
+	}
+	
+	
+	void display() {
+		if(size<1) {
+			System.out.println("the array is empty");
+		}
+		for(int i=0;i<size;i++) {
+			System.out.println(arr[i]);
+		}
+		System.out.println();
+	}
+	
+	int search(int index) {
+		if(index>=size) {
+			System.out.println("invalid index ");
+			return -9999;
+		}
+		return arr[index];
+	}
+	
+	
+	
+	
+	
+	public static void main(String[] args) {
+		Array2 a1=new Array2(5);
+		a1.insert(0, 10);
+		a1.insert(0, 15);
+		a1.insert(0, 45);
+		
+		a1.display();
+		
+		System.out.println("searching element is : "+a1.search(2)  );
+	}	
+}

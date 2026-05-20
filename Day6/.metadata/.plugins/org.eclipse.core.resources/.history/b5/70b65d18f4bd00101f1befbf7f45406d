@@ -1,0 +1,9 @@
+package training.day6;
+
+public final  class B extends A {
+	@Override
+	public As getInfo() {
+		// TODO Auto-generated method stub
+		return this;
+	}
+}

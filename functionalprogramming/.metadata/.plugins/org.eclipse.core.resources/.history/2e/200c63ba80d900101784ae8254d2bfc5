@@ -1,0 +1,16 @@
+package streams;
+
+public class Person {
+	private String name;
+	private int age;
+	private String gender;
+	private String city;
+	public Person(String name, int age, String gender, String city) {
+		super();
+		this.name = name;
+		this.age = age;
+		this.gender = gender;
+		this.city = city;
+	}
+	
+}

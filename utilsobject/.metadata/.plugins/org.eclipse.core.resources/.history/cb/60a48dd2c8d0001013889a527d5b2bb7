@@ -1,0 +1,17 @@
+package packagetime;
+
+import java.time.LocalDate;
+import java.time.Period;
+
+public class ModernDateTime {
+	public static void main(String[] args) {
+		LocalDate today = LocalDate.now();
+		System.out.println("today's date " + today);
+		LocalDate birthday = LocalDate.of(2002, 12, 13);
+
+		System.out.println(birthday);
+		Period dateOf=Period.between(today, birthday);
+		System.out.println("date difference "+dateOf.getYears() +"years "+dateOf.getMonths() +"months "+dateOf.getDays()+" days"  );
+
+	}
+}

@@ -1,0 +1,11 @@
+package com;
+
+public class PaymentProcessor {
+	
+	
+	
+	CreditCardPayment c=new CreditCardPayment();
+	public void makepayment() {
+		c.makePayment();
+	}
+}

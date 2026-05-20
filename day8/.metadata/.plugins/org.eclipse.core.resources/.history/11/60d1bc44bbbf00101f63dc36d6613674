@@ -1,0 +1,12 @@
+package day8t.composition;
+
+public class Address {
+	private String Street;
+	private String	city;
+	public Address(String street, String city) {
+		
+		Street = street;
+		this.city = city;
+	}
+	
+}

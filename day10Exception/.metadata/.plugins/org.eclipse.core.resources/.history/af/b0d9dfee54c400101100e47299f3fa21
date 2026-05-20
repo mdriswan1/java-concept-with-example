@@ -1,0 +1,28 @@
+package exception.custom;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+import exception.log.ValidateService;
+
+public class MainClass {
+	private static final Logger logger=LogManager.getLogger(ValidateService.class);
+	public static void main(String[] args) throws InvalidException {
+		UserRegisteration u=new UserRegisteration();
+		try {
+			u.registeruser("riswan","riswan@gmail.com");
+		} catch (InvalidException e) {
+			System.err.println(e.getMessage());
+		}
+		
+		
+		AgeValidate age=new AgeValidate();
+		try {
+		
+		age.registerVote("riswan", 16);
+		}catch (InvalidAgeException e) {
+			System.err.println(e.getMessage());
+		}
+		
+	}
+}

@@ -1,0 +1,5 @@
+package jdbc.start;
+
+public class ResultSetCheck {
+
+}

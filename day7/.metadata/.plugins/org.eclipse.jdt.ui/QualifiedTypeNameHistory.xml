@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.lang.annotation.RetentionPolicy"/>
+    <fullyQualifiedTypeName name="java.lang.annotation.Target"/>
+    <fullyQualifiedTypeName name="java.lang.annotation.ElementType"/>
+    <fullyQualifiedTypeName name="interfacee.M.OPerations"/>
+    <fullyQualifiedTypeName name="interfacee.M.SecureCard"/>
+    <fullyQualifiedTypeName name="java.lang.FunctionalInterface"/>
+    <fullyQualifiedTypeName name="nested.StaticNestedClass"/>
+    <fullyQualifiedTypeName name="nested.StaticNestedClass.Branch"/>
+    <fullyQualifiedTypeName name="nested.NonstaticInnerClass"/>
+    <fullyQualifiedTypeName name="nested.NonstaticInnerClass.Branch"/>
+    <fullyQualifiedTypeName name="LoanProcessor"/>
+    <fullyQualifiedTypeName name="nested.LocalInnerClass"/>
+    <fullyQualifiedTypeName name="nested.LoanProcess"/>
+    <fullyQualifiedTypeName name="example.A"/>
+    <fullyQualifiedTypeName name="com.CreditCardPayment"/>
+    <fullyQualifiedTypeName name="com.PaymentProcessor"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="com.PaymentMode"/>
+    <fullyQualifiedTypeName name="com.WalletPayment"/>
+    <fullyQualifiedTypeName name="nestedd.DatabaseConnection"/>
+    <fullyQualifiedTypeName name="nestedd.DatabaseConnection.DbConfig"/>
+    <fullyQualifiedTypeName name="java.util.EnumMap"/>
+    <fullyQualifiedTypeName name="task.nested2.Employee"/>
+    <fullyQualifiedTypeName name="task.nested2.Employee.ReportGenerated"/>
+    <fullyQualifiedTypeName name="task3.nested.LoanValidator"/>
+    <fullyQualifiedTypeName name="task3.nested.MainClass"/>
+    <fullyQualifiedTypeName name="logger.Logger"/>
+    <fullyQualifiedTypeName name="single2.DatabaseConnection"/>
+    <fullyQualifiedTypeName name="java.lang.Thread"/>
+    <fullyQualifiedTypeName name="transport.Truck"/>
+    <fullyQualifiedTypeName name="transport.Aircargo"/>
+    <fullyQualifiedTypeName name="transport.Ship"/>
+    <fullyQualifiedTypeName name="transport.Transport"/>
+    <fullyQualifiedTypeName name="transport.TransportFactory"/>
+    <fullyQualifiedTypeName name="transport.PaymentProcessor"/>
+</qualifiedTypeNameHistroy>

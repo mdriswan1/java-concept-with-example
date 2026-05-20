@@ -1,0 +1,16 @@
+package training.day6;
+
+public sealed class A permits B,C{
+	
+	public A(int a) {
+		super();
+		this.a = a;
+	}
+	int a;
+	public A getInfo() {
+		return this;
+		
+	}
+
+	
+}

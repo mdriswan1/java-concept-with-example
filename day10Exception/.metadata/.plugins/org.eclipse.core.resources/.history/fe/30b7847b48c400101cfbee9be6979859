@@ -1,0 +1,9 @@
+package exception.chaning;
+
+public class Voterverfication {
+	public void registeration(String name,int age) throws Myexception {
+		if(age <18) {
+			throw new Myexception("age must should be 18");
+		}
+	}
+}

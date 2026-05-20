@@ -1,0 +1,13 @@
+package Training;
+
+public class Demo {
+	public static void main(String[]args) {
+		String name="smith";
+		String name2="smith";
+		System.out.println(name);
+		System.out.println(name2);
+		name="rahul";
+		System.out.println(name);
+		System.out.println(name2);
+	}
+}

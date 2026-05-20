@@ -1,0 +1,2 @@
+hello from java nio 
+writing file using files.write() is easy and powerful

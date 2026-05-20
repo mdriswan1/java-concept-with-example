@@ -1,0 +1,8 @@
+package assesment.hospital;
+
+public class BookAppoinment {
+	public static void main(String[] args) {
+		AppoinmentSlot slot=new AppoinmentSlot(new Pateint(2));
+		AppoinmentSlot slot2=new AppoinmentSlot(new Pateint(7))
+	}
+}

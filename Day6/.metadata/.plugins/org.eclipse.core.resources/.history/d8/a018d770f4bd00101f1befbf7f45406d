@@ -1,0 +1,5 @@
+package training.day6;
+
+public non-sealed class C extends A{
+
+}

@@ -1,0 +1,5 @@
+package assesment.inventory;
+
+public class InvalidQualityException {
+
+}

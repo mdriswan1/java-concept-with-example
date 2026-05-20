@@ -1,0 +1,11 @@
+package com.bank;
+
+public class BankDriver {
+	public static void main(String[] args) {
+		Account c1=new CurrentAccount("7898987893", "riswan",9765, 0);
+		SavingAccount s1=new SavingAccount("9986643", "ussain faizal", 77889, 0);
+		
+		System.out.println(c1.showDetails());
+		
+	}
+}

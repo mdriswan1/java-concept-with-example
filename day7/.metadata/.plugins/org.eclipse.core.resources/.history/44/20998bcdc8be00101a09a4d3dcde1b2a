@@ -1,0 +1,10 @@
+package nested;
+
+import nested.StaticNestedClass.Branch;
+
+public class MainClass {
+	public static void main(String[] args) {
+		StaticNestedClass.Branch Chennaibranch=new Branch("ch02", "chennai");
+		Chennaibranch.displayDetails();
+	}
+}

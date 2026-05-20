@@ -1,0 +1,13 @@
+package task.course;
+
+public class course {
+	private int courseid;
+	private String coursename;
+	public course(int courseid, String coursename) {
+		super();
+		this.courseid = courseid;
+		this.coursename = coursename;
+	}
+	
+	
+}

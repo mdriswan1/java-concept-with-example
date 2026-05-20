@@ -1,0 +1,19 @@
+package functionalprog.basic;
+
+import java.util.function.Supplier;
+
+public class GenerateOTP {
+	public String getOtp() {
+		int otp=(int)(Math.random()*900000)+100000;//6 digit otp
+		return String.valueOf(otp);
+	}
+	
+	public static void main(String[] args) {
+		Supplier<String> getotp=()->{
+			int otp=(int)(Math.random()*900000)+100000;
+			return String.valueOf(otp);
+		};
+		
+		System.out.println(getotp.get());
+	}
+}

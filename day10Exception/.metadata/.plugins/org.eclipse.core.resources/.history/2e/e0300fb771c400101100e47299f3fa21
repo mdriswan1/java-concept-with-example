@@ -1,0 +1,15 @@
+package assesment.inventory;
+
+public class QuantityCheck {
+	public static void main(String[] args) {
+		String [] quantity= {"2","4","39","56","25","76d","32"};
+		int[] quantitys=new int[quantity.length];
+		try {
+			for(int i=0;i<quantity.length;i++) {
+				
+			}
+		}catch (InvalidQualityException e) {
+			// TODO: handle exception
+		}
+	}
+}

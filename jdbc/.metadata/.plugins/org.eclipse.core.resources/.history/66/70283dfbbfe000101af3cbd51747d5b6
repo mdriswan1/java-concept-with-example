@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+<employee id="1">
+<name>riswan</name>
+<age>18</age>
+<department>cse</department>
+</employee>
+
+<employee id="2">
+<name>riswan</name>
+<age>18</age>
+<department>cse</department>
+</employee>
+</employees>

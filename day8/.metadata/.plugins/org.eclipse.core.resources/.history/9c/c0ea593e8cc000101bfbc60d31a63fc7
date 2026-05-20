@@ -1,0 +1,20 @@
+package task.realworld;
+
+public class HotelConfig {
+	
+	private static HotelConfig instance; 
+	
+	private String name;
+	private String city;
+	
+	
+	public static void getInstance() {
+		if()
+	}
+	
+	
+	private HotelConfig(String name,String city) {
+		this.city=city;
+		this.name=name;
+	}
+}

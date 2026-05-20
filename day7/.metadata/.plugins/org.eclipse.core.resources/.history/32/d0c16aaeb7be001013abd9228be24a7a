@@ -1,0 +1,11 @@
+package interfacee.M;
+
+import java.lang.annotation.Annotation;
+@SecureCard
+public class OPerations{
+	void method1() {
+		System.out.println("testing");
+	}
+
+
+}

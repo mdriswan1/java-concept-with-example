@@ -1,0 +1,8 @@
+package single2;
+
+public class DatabaseConnection {
+	static DatabaseConnection dbc;
+	public void connect() {
+		
+	}
+}

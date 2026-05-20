@@ -1,0 +1,18 @@
+package training9.builder;
+
+public class Person {
+	private String name;
+	private String email;
+	private int age;
+	private String proffession;
+	private String hobby;
+	
+	public static class Builder{
+		private String name;
+		private String email;
+		private int age;
+		private String proffession;
+		private String hobby;
+	}
+	
+}

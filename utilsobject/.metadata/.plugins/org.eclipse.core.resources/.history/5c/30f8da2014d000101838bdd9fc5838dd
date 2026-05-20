@@ -1,0 +1,24 @@
+package util.date;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+public class WorkingWithDates {
+	public static void main(String[] args) {
+		Date currentDate = new Date();
+		System.out.println("current and date & time " + currentDate);
+		System.out.println("\nyear : "+currentDate.getYear());
+		System.out.println("Month : "+currentDate.getMonth());
+		System.out.println("day :"+currentDate.getDay());
+		
+		
+		SimpleDateFormat sdf1=new SimpleDateFormat("dd/mm/yyyy");
+		SimpleDateFormat  sdf2=new SimpleDateFormat("EEEE,MMMM dd yyyy");
+		SimpleDateFormat sdf3=new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+		
+		
+		System.out.println(sdf1);
+		System.out.println(sdf2);
+		System.out.println(sdf3);
+	}
+}

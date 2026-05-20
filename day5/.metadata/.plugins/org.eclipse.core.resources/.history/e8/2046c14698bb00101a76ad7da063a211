@@ -1,0 +1,10 @@
+package training5.account;
+
+public class Palindrome {
+	public static void main(String[] args) {
+		StringBuilder word=new StringBuilder("malayalam");
+		StringBuilder w2=word.reverse();
+		System.out.println(word.equals(w2));
+		
+	}
+}

@@ -1,0 +1,10 @@
+package functionalprog.basic;
+
+public class Employee {
+	private String name;
+	private int deptID;
+	private double salaryl;
+	
+	
+	
+}

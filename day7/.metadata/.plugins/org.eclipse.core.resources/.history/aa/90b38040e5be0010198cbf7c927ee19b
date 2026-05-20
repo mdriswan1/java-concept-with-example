@@ -1,0 +1,11 @@
+package com;
+
+public class WalletPayment {
+	PaymentProcessor p1=new PaymentProcessor();
+	
+	public void makepayment() {
+		
+		System.out.println("mkae payment from wallet payment");
+		p1.makepayment();
+	}
+}

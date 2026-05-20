@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees
+xmlns:xsi="http://www.w3.org/2001/xmlschema-instance"
+xsi:noNamespaceSchemaLocation="employee.xsd">
+
+<employee id="1">
+<name>riswan</name>
+<age>20</age>
+<department>cse</department>
+</employee>
+
+<employee id="2">
+<name>mohamed</name>
+<age>sf</age>
+<department>cse</department>
+</employee>
+</employees>

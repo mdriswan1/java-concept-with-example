@@ -1,0 +1,30 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+nav{
+    height: 80x;
+    width: 100%;
+    background-color: rgb(9, 9, 45);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    color: white;
+}
+
+nav>.list>ol{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+.nav-button>button{
+    height: 30px;
+    width: 60px;
+}
+.nav-button>#admin{
+    background-color:rgb(9, 9, 45) ;
+    color: white;
+    border: none;
+}

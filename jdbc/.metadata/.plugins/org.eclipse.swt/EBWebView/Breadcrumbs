@@ -1,0 +1,31 @@
+0:00:06 Microsoft.UnloadController.TabStripEmpty
+0:00:06 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:06 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:06 Microsoft.Shutdown.OnWindowClosing
+0:00:06 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:06 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:06 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:00:06 Widget Closed: BrowserWidget
+0:00:06 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:06 Microsoft.Shutdown.OnWindowClosing
+0:00:06 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:00:06 Microsoft.Browser_Removed
+0:00:06 Tab3 StartNav5 #typed
+0:00:06 Tab3 FinishNav4
+0:00:06 Tab3 PageLoad
+0:00:06 Tab3 FinishNav5
+0:00:06 Tab3 PageLoad
+0:00:07 Tab3 StartNav6 #typed
+0:00:07 Tab3 FinishNav6
+0:00:07 Tab3 PageLoad
+0:00:08 Tab3 StartNav7 #typed
+0:00:08 Tab3 FinishNav7
+0:00:08 Tab3 PageLoad
+0:00:54 Tab1 PageLoad
+0:05:04 Tab3 StartNav8 #typed
+0:05:04 Tab3 FinishNav8
+0:05:04 Tab3 PageLoad
+2:19:52 Tab3 StartNav9 #typed
+2:19:52 Tab3 FinishNav9
+2:19:52 Tab3 PageLoad
+4:33:40 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

@@ -1,0 +1,8 @@
+package task.task10;
+
+public class OrderitemDriver {
+	public static void main(String[] args) {
+		OrderItem o1=new OrderItem(1, "laptop", 6, 15000);
+		o1.printdetails();
+	}
+}

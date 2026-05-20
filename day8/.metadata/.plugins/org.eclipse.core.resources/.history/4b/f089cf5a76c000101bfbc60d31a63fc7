@@ -1,0 +1,23 @@
+package task.aggregation;
+
+import java.util.List;
+
+import task.employee.Employee;
+
+public class Department {
+	private int deptid;
+	private String deptname;
+	private List<Employee> employees;
+	
+	
+	public Department(int deptid, String deptname, List<Employee> employees) {
+		super();
+		this.deptid = deptid;
+		this.deptname = deptname;
+		this.employees = employees;
+	}
+
+	public void addEmployee(Employee e) {
+		employees.add(e);
+	}
+}

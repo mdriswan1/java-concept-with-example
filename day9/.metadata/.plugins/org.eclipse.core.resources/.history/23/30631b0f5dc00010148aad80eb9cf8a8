@@ -1,0 +1,10 @@
+package training9.builder;
+
+public class Example {
+	public static void main(String[] args) {
+		System.out.println("programs Started");
+		int a=10/0;
+		System.out.println(a);
+		System.out.println("programs ends");
+	}
+}

@@ -1,0 +1,9 @@
+package jdbc.start;
+
+import java.sql.Connection;
+
+public class TestConnection {
+	public static void main(String[] args) {
+		Connection con= CreateConnection.getConnection();
+	}
+}

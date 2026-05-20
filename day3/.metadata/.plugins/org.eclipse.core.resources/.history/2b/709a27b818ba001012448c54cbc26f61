@@ -1,0 +1,21 @@
+package day3;
+
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+import java.io.Serializable;
+
+public class TraisentModiffer implements Serializable{
+	String email="riswan@gmail.com";
+	String password="r123";
+	public static void main(String[] args) {
+		TraisentModiffer logindata=new TraisentModiffer();
+		try(ObjectOutputStream out=new ObjectOutputStream(new FileOutputStream("C:\\Users\\Vastpro-6\\Desktop\\trainig\\day3\\userData.txt"))){
+			out.writeObject(logindata);
+			
+		}catch(IOException e) {
+			e.printStackTrace();
+		}
+	}
+}

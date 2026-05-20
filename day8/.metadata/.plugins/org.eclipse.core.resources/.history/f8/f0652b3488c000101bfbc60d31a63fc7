@@ -1,0 +1,11 @@
+package task.association_aggregration;
+
+public class Doctor {
+	private String name;
+
+	public Doctor(String name) {
+		super();
+		this.name = name;
+	}
+	
+}

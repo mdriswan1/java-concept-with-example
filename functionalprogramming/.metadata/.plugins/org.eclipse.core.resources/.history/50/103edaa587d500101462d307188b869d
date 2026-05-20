@@ -1,0 +1,15 @@
+package functionalprog.basic;
+
+public class SideEffect {
+	int count;
+	public static void main(String[] args) {
+		SideEffect se=new SideEffect();
+		se.increment(10);
+	}
+	
+	public void increment(int x) {
+		count++;
+		System.out.println(x);
+	}
+	
+}

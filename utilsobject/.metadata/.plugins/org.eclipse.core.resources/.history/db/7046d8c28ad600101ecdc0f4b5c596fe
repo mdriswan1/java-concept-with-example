@@ -1,0 +1,34 @@
+
+public class Problem {
+
+	static int secondHighest(int[] a) {
+		int max = a[0];
+		int count = 0;
+		for (int j = 0; j <= 1; j++) {
+
+			for (int i = 1; i < a.length; i++) {
+				if (a[i] == Integer.MIN_VALUE) {
+					continue;
+				}
+				if (max == a[i]) {
+					count++;
+					a[i] = Integer.MIN_VALUE;
+				} else if (max < a[i]) {
+					max = a[i];
+					a[i] = Integer.MIN_VALUE;
+				}
+				if (count == a.length - 1) {
+					return -1;
+				}
+
+			}
+
+		}
+		return max;
+	}
+
+	public static void main(String[] args) {
+		int []a= {10,10,10};
+		System.out.println();
+	}
+}

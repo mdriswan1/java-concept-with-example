@@ -1,0 +1,16 @@
+package socket.networking;
+
+import java.io.IOException;
+import java.net.Inet4Address;
+import java.net.InetAddress;
+
+public class GetIpAddress {
+	public static void main(String[] args) {
+		try {
+			Inet4Address adress=InetAddress.getByName("google.com");
+			InetAddress address=InetAddress.getByName("localhost");
+		}catch (IOException e) {
+			// TODO: handle exception
+		}
+	}
+}

@@ -1,0 +1,11 @@
+package exception;
+
+public class stackover {
+	public static void main(String[] args) {
+		method();
+	}
+	
+	public static void method() {
+		
+	}
+}

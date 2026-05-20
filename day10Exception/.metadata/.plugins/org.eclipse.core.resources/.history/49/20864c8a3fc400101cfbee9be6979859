@@ -1,0 +1,7 @@
+package exception.custom;
+
+public class InvalidAgeException extends RuntimeException{
+	public InvalidAgeException(String message) {
+		Super(message);
+	}
+}

@@ -1,0 +1,12 @@
+package com;
+
+public class WalletPayment implements PaymentMode {
+	PaymentProcessor p1=new PaymentProcessor();
+
+	@Override
+	public void makePayment() {
+		// TODO Auto-generated method stub
+		
+	}
+		
+}

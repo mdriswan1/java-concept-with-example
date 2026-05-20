@@ -1,0 +1,11 @@
+package assesment.hospital;
+
+public class AppoinmentSlot {
+	private Pateint patient;
+
+	public AppoinmentSlot(Pateint patient) {
+		super();
+		this.patient = patient;
+	}
+	
+}

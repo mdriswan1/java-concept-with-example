@@ -1,0 +1,36 @@
+package packagetime;
+
+import java.time.Duration;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+import java.time.Period;
+
+public class ModernDateTime {
+	public static void main(String[] args) {
+		LocalDate today = LocalDate.now();
+		System.out.println("today's date " + today);
+		LocalDate birthday = LocalDate.of(2002, 10, 13);
+
+		System.out.println(birthday);
+		Period dateOf = Period.between(today, birthday);
+		System.out.println("date difference " + dateOf.getYears() + "years " + dateOf.getMonths() + "months "
+				+ dateOf.getDays() + " days");
+		
+		
+		LocalTime timeNow=LocalTime.now();
+		System.out.println("\ncurrent Time : "+timeNow);
+		
+		LocalTime end=LocalTime.of(18, 15);
+		Duration working =Duration.between(timeNow, end);
+		
+		
+		System.out.println("\nWorking hours: "+working.toHours() +" hours "+(working.toMinutes()%60 )+" minutes");
+
+		
+		
+		LocalDateTime currentDateTime=LocalDateTime.now();
+		System.out.println("\ncurrent Date & time "+currentDateTime);
+		
+	}
+}

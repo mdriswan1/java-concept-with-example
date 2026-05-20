@@ -1,0 +1,10 @@
+package task.course;
+
+import java.util.List;
+
+public class Student {
+	private String name;
+	private int stdid;
+	private List<course> courses;
+	
+}

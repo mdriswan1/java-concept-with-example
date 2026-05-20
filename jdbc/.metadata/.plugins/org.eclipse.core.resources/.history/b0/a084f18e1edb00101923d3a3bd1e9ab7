@@ -1,0 +1,26 @@
+package jdbc.start;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+
+public class TestConnection {
+	public static void main(String[] args) {
+		Connection con=null;
+		try {
+			con= CreateConnection.getConnection();
+			System.out.println(con);
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		finally {
+			try {
+				if(con!=null)
+					con.close();
+			} catch (SQLException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		}
+	}
+}

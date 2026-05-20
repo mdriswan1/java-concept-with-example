@@ -1,0 +1,21 @@
+package day3task;
+import java.util.*;
+public class Electriccity {
+	static Scanner sc=new Scanner(System.in);
+	public static void main(String[] args) {
+		float unit=sc.nextFloat();
+		float bill;
+		
+		if(unit>0 && unit<=100) {
+			bill=unit*5;
+		}
+		else if(unit>100 && unit<=200) {
+			float rem=unit-100;
+			System.out.println(rem);
+			float rem2=unit-rem;
+			System.out.println(rem2);
+			bill=rem*8;
+			bill+=rem*rem2;
+		}
+	}
+}

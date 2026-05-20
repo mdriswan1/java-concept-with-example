@@ -1,0 +1,16 @@
+package Training;
+
+import java.math.BigDecimal;
+
+public class Overflow {
+	public static void main(String[] args) {
+		
+		BigDecimal x=new BigDecimal(4.35);
+		BigDecimal y=new BigDecimal(100);
+		
+		System.out.println(x.multiply(y));
+		System.out.println(Math.ceil(4.35*100));
+
+	
+	}
+}

@@ -1,0 +1,10 @@
+package Training;
+
+import java.math.BigDecimal;
+
+public class Overflow {
+	public static void main(String[] args) {
+		String s1="Welcome to java programming";
+		System.out.println(s1.replace('W', 'w'));
+	}
+}

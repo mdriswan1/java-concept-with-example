@@ -1,0 +1,7 @@
+package exception;
+
+public class Myresource {
+	public void method1() {
+		System.out.println("hi this is mehtod");
+	}
+}

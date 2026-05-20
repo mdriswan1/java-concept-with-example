@@ -1,0 +1,10 @@
+package bank;
+
+public interface CardVerification {
+	int numDigits=16;
+	public boolean verifyCard(String cardNumber);
+	public void showCardType();
+	
+	
+	
+}

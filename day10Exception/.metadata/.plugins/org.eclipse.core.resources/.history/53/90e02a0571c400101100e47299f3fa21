@@ -1,0 +1,9 @@
+package assesment.inventory;
+
+public class InvalidQualityException extends Exception {
+
+	public InvalidQualityException(String message) {
+		super(message);
+	}
+	
+}

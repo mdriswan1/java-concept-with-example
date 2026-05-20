@@ -1,0 +1,10 @@
+package util.date;
+
+import java.util.Date;
+
+public class WorkingWithDates {
+	public static void main(String[] args) {
+		Date currentDate = new Date();
+		System.out.println("current and date & time " + currentDate.getYear());
+	}
+}

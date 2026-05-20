@@ -1,0 +1,11 @@
+package assesment.login;
+import java.util.*;
+public class Login {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		try {
+			String email=sc.next();
+			String password=sc.next();
+		}
+	}
+}

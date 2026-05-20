@@ -1,0 +1,30 @@
+package task;
+
+public class ConfigManager {
+	private String url;
+	private String port;
+	private String environment;
+	
+	private static ConfigManager instance;
+
+	
+	public static ConfigManager getInstance(String url,String port,String enviornment) {
+		if(instance ==null) {
+			instance=new ConfigManager(url, port, enviornment);
+			return 
+		}
+		System.out.println("already object is present");
+		retur
+	}
+
+
+	private ConfigManager(String url, String port, String environment) {
+		System.out.println("object created");
+		this.url = url;
+		this.port = port;
+		this.environment = environment;
+	}
+	
+	
+	
+}

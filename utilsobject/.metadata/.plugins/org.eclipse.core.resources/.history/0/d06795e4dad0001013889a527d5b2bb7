@@ -1,0 +1,20 @@
+package locale_i18n;
+
+import java.util.Locale;
+
+public class WorkingWithLocale {
+	public static void main(String[] args) {
+		Locale[] locales= {
+			Locale.US,
+			Locale.UK,
+			Locale.FRANCE,
+			Locale.JAPAN,
+			Locale.GERMANY,
+			new Locale.Builder()
+			.setLanguage("en")
+			.setRegion("IN")
+			.build()
+			
+		};
+	}
+}

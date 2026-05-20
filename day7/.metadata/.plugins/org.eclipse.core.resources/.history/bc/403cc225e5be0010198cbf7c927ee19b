@@ -1,0 +1,9 @@
+package com;
+
+public class PaymentProcessor implements PaymentMode{
+	
+	
+	
+	CreditCardPayment c=new CreditCardPayment();
+	
+}

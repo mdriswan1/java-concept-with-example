@@ -1,0 +1,20 @@
+package functionalprog.basic;
+
+public class NumericOperation {
+	public int addNumber(int a,int b) {
+		return a+b;
+	}
+	
+	public int multiply(int a,int b) {
+		return a+b;
+	}
+
+	public static void main(String[] args) {
+		NumericOperation n=new NumericOperation();
+		int result=n.addNumber(10, 34);
+		System.out.println(result);
+		
+		int result2=n.multiply(10, 34);
+		
+	}
+}

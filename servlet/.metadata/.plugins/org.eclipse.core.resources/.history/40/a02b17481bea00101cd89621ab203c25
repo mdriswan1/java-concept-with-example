@@ -1,0 +1,7 @@
+package dao;
+
+import com.db.CreateNewUser;
+
+public class NewUser {
+	CreateNewUser
+}

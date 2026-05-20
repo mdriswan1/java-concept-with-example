@@ -1,0 +1,18 @@
+package exception;
+
+public class MainClass {
+	public static void main(String[] args) {
+		String str="myserver";
+		Network n=new Network(str);
+		Myresource my=new Myresource();
+		try(n;my){
+			n.sendData("my data");
+			my.method1();
+		}catch (Exception e) {
+			// TODO: handle exception
+			System.out.println("inside catch block");
+		}finally {
+			System.out.println("inside finally block");
+		}
+	}
+}

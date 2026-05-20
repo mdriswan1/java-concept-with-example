@@ -1,0 +1,25 @@
+package nested;
+
+public class StaticNestedClass {
+	private static String bankName="global name";
+	private String tagline="make your banking simple";
+	
+	
+	public static void method1() {
+		System.out.println("this is a static method");
+	}
+	public void method2() {
+		System.out.println("this is non static method");
+	}
+	
+	public static class Branch{
+		private String branchCode;
+		private String branchAddress;
+		public Branch(String branchCode, String branchAddress) {
+			
+			this.branchCode = branchCode;
+			this.branchAddress = branchAddress;
+		}
+		
+	}
+}

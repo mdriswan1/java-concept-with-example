@@ -1,0 +1,22 @@
+package com.db;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+public class CreateNewUser {
+	public void registerUser() {
+		StringBuilder sql=new StringBuilder();
+		sql.append("insert into users (username,password,full_name,is_active,create_at)");
+		sql.append("values(?,?,?,?,?");
+		try(Connection conn=CreateConnection.getConnection();
+				PreparedStatement ps=conn.prepareStatement(sql.toString());){
+			ps.setString(1, username);
+			
+			
+		}catch (SQLException e) {
+			e.printStackTrace();
+			// TODO: handle exception
+		}
+	}
+}

@@ -1,0 +1,16 @@
+package task.association_aggregration;
+
+import java.util.ArrayList;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Hospital h1=new Hospital(new ArrayList<Doctor>());
+		Doctor d1=new Doctor("riswan",new ArrayList<Patient>());
+		
+		
+		Patient p1=new Patient("ussain");
+		
+		
+		h1.setDoctors(new );
+	}
+}

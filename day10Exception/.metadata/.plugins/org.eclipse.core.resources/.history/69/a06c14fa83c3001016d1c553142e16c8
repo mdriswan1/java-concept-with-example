@@ -1,0 +1,15 @@
+package exception;
+
+public class Probagation {
+	public static void main(String[] args) {
+		
+	}
+	
+	public static void m1() {
+		System.out.println("this is m1");
+	}
+	public statuc  void m2() {
+		System.out.println("this is m2");
+	}
+	p
+}

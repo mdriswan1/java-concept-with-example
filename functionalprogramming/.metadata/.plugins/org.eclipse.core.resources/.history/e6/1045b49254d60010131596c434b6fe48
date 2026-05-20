@@ -1,0 +1,14 @@
+package functionalprog.basic;
+
+import java.util.function.Predicate;
+
+public class AgeCheck {
+	public static void main(String[] args) {
+		Predicate<Integer> checkAge=(age)->age>18;
+		System.out.println(checkAge.test(19));	
+		
+		boolean b1=checkAge.test(14);
+		boolean b2=checkAge.test(23);
+	
+	}
+}

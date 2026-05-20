@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN"> 
+<Appenders>
+
+<File name="MyFileAppenders" filename="${sys:user.dir}/logs/myapp.log">
+	<PatternLayout pattern="%d{dd/MM/yyyy HH:mm:ss} %-5p %c{1} - %m%n%throwable"/>
+	
+
+</File>
+<Loggers>
+<Root level="debug">
+	<AppenderRef ref="MyFileAppender"></AppenderRef>
+</Root>
+</Loggers>
+</Appenders>
+
+</Configuration>

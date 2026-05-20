@@ -1,0 +1,39 @@
+package jdbc.start;
+
+import java.sql.Connection;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class Reverse {
+	public static void main(String[] args) {
+		Connection c=null;
+		try {
+			c=CreateConnection.getConnection();
+			Statement st=c.createStatement();
+			ResultSet rs=st.executeQuery("select * from employee");
+			
+			while(rs.next()) {
+				int id=rs.getInt("emp_id");
+				String name=rs.getString("emp_name");
+				double sal=rs.getDouble("salary");
+				
+				System.out.println(id +" "+name+ " "+sal);
+			}
+			
+			System.out.println("-----------reverse----------------");
+			
+			while(rs.previous()) {
+				int id=rs.getInt("emp_id");
+				String name=rs.getString("emp_name");
+				double sal=rs.getDouble("salary");
+				
+				System.out.println(id +" "+name+ " "+sal);
+			}
+		}catch (SQLException e) {
+			// TODO: handle exception
+		}finally {
+			CreateConnection.closeConnection(c);
+		}
+	}
+}

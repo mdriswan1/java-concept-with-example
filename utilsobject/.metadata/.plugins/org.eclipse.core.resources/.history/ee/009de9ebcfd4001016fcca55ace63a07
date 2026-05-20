@@ -1,0 +1,15 @@
+package properties;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class PropertyFile {
+	public static void main(String[] args) {
+		try {
+			Properties props=new Properties();
+			FileInputStream fis=new FileInputStream("app.properties");
+			props.load(fis);
+			fis.close();
+		}
+	}
+}

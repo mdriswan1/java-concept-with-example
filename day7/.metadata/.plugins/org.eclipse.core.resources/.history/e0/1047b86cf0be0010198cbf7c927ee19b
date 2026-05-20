@@ -1,0 +1,17 @@
+package transport;
+
+public class TransportFactory {
+	public static Transport gettransport(String type) {
+		if(type.equalsIgnoreCase("truck")){
+			Truck t=new Truck();
+			return t;
+		}else if(type.equalsIgnoreCase("aircargo")) {
+			Aircargo a=new Aircargo();
+			return a;
+		}else if(type.equalsIgnoreCase("ship")) {
+			Ship s=new Ship();
+			return s;
+		}
+		return null;
+	}
+}

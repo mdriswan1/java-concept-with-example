@@ -1,0 +1,23 @@
+package logger;
+
+public class Logger {
+
+	 private static Logger log;
+	 
+	 public  static Logger getInstance() {
+		 if(log!=null) {
+			log =new Logger();
+			 
+			
+		 }
+		 System.out.println("already object is present");
+		 return log;
+	 }
+
+	 private Logger() {
+		
+	 }
+	 
+	 
+	
+}

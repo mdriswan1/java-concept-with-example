@@ -1,0 +1,23 @@
+package util.date;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.TimeZone;
+
+public class WorkingWithTimeZones {
+	public static void main(String[] args) {
+		String []zones= {
+				"asia/kolkata",
+				"america/new_york",
+				"america/los_angles",
+				"europe/london",
+				"australia/sydney"
+		};
+		
+		SimpleDateFormat sdf=new SimpleDateFormat("dd/MM/yyyy HH:mm:ss z");
+		Date currentDate=new Date();
+		for(String zoneid :zones) {
+			TimeZone tz=TimeZone.getTimeZone(zoneid);
+		}
+	}
+}

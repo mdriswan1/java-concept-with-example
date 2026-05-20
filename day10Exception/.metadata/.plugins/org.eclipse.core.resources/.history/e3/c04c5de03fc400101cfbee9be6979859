@@ -1,0 +1,10 @@
+package exception.custom;
+
+public class AgeValidate {
+	public void registerVote(String name,int age) {
+		if(age<18) {
+			throw new InvalidAgeException("voter must should be 18");
+		}
+		System.out.println("voter register succesfully "+age);
+	}
+}

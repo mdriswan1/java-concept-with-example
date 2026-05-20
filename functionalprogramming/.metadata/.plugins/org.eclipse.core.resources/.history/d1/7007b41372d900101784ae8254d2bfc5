@@ -1,0 +1,29 @@
+package streams;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.stream.Stream;
+
+public class Streamprog {
+	public static void main(String[] args) {
+		List<Integer> list1 = List.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
+		List<String> list2 = List.of("arya", "riswan", "mohamed", "ussain");
+		List<String> list3 = List.of("samunng", "lg", "lenova", "hp", "apple","lenova");
+		list1.stream().filter(n -> n % 2 == 0).forEach(System.out::println);
+
+		List<String> list = list2.stream().map(String::toUpperCase).filter(n -> n.startsWith("A")).toList();
+
+		list3.stream().forEach(System.out::println);
+		System.out.println(list);
+
+		System.out.println(list1.stream().filter(n -> n > 5).count());// it will return long datatype
+
+		List<String> li = list3.stream().filter(n -> (n.length() > 4)).toList();
+		System.out.println(li);
+
+		
+		Set<String> set1=new HashSet<String>(li);
+		System.out.println(set1);
+	}
+}

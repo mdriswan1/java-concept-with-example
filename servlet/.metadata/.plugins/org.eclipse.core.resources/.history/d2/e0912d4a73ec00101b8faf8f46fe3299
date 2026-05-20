@@ -1,0 +1,29 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<jsp:include page="/commom/header.jsp"></jsp:include>
+<%
+	String username=(String) session.getAttribute("username");
+	if(session.getId()!=null){
+		%>
+		<h1><%=username %></h1>	
+	<% }else{%>
+		
+	<%} %>
+	
+
+
+<h1>welcome---<%= username %></h1>
+<h1>role: <%= session.getAttribute("role") %></h1>
+<h1><%= session.getAttribute("session") %></h1>
+
+<jsp:include page="/commom/footer.jsp"></jsp:include>
+</body>
+</html>

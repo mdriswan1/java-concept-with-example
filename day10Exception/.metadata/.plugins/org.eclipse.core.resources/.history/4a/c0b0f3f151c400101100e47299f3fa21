@@ -1,0 +1,6 @@
+package exception.log;
+
+
+public class ValidateService {
+	private static final Logge loggerr=LogManager.getLogger(ValidateService); 
+}

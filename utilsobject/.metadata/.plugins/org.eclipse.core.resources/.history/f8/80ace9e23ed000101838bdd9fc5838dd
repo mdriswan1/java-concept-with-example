@@ -1,0 +1,14 @@
+package array;
+
+public class Array2 {
+	private int[]arr;
+	private int size;
+	private int capacity;
+	
+	Array2(int capacity){
+		this.capacity=capacity;
+		size=0;
+		arr=new int[capacity];
+		
+	}
+}

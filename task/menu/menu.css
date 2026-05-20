@@ -1,0 +1,123 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(25, 32, 50) ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.all{
+    width: 640px;
+    
+    height: 200px;
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    color: white;
+    gap: 10px;
+}
+.head>i{
+    font-size: 40px;
+}
+.pic{
+    margin-top: 20px;
+    height: 425px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("./chilling-cafe-01.jpg");
+}
+.price{
+    height: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+   
+    text-align: center;
+    gap: 10px;
+
+}
+.header{
+    border: 1px solid black;
+}
+.price>h1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #996633;
+
+}
+.tm-text-left{
+    
+    text-align: left;
+    margin-left: 10px;
+}
+table{
+    width: 100%;
+}
+
+th,td{
+    padding: 5px;
+    font-size: 20px;
+}
+.special{
+   
+    height: 400px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.image{
+    height: 400px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+#im1{
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 150px;
+    background-image: url("./chilling-cafe-11.jpg");
+}
+#im2{
+     background-repeat: no-repeat;
+    background-size: cover;
+     height: 150px;
+    width: 150px;
+    background-image: url("./chilling-cafe-12.jpg");
+}
+#im3{
+     background-repeat: no-repeat;
+    background-size: cover;
+     height: 150px;
+    width:150px;
+    background-image: url("./chilling-cafe-13.jpg");
+}
+.special>h1{
+    margin-top: 20px;
+    color: #996633;
+}
+.descritpion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 110px;
+    margin-bottom: 70px;
+}
+#names{
+    font-size: 20px;
+}
+.about{
+    height: 300px;
+    background-color: white;
+}

@@ -1,0 +1,26 @@
+package assesment2.task1;
+
+public class User implements Validator {
+	private String email;
+	private String password;
+	
+	public User() {
+		
+	}
+
+	@Override
+	public boolean emailValidater(String email) {
+		if(email.contains("@")&& email.contains(".")) {
+			return true;
+		}
+		return false;
+	}
+
+	@Override
+	public boolean passwordValidater(String password) {
+		if(password.length()>8)){
+			return true;
+		}
+		return false;
+	}
+}

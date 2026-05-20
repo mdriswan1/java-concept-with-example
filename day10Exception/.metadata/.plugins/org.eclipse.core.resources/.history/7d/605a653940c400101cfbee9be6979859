@@ -1,0 +1,18 @@
+package exception.custom;
+
+public class MainClass {
+	public static void main(String[] args) throws InvalidException {
+		UserRegisteration u=new UserRegisteration();
+		try {
+			u.registeruser("riswan","riswan@gmail.com");
+		} catch (InvalidException e) {
+			System.err.println(e.getMessage());
+		}
+		
+		
+		AgeValidate age=new AgeValidate();
+		
+		
+		age.registerVote("riswan", 16);
+	}
+}

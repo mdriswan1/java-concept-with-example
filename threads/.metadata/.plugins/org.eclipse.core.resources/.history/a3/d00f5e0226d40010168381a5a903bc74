@@ -1,0 +1,30 @@
+package assesment2.task2;
+
+import java.io.BufferedWriter;
+import java.io.FileOutputStream;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class FileLogWriter extends Thread implements LogWriter{
+
+	@Override
+	public void writeLog(String message) {
+		try(BufferedWriter bw=new BufferedWriter(new FileWriter("files/log.txt",true))){
+			byte[] b=message.getBytes();
+			bw.write(message);
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	 public FileLogWriter() {
+		// TODO Auto-generated constructor stub
+	}
+	 @Override
+	public void run() {
+		 String message="ihwygech";
+		writeLog(message);
+	}
+	 
+}

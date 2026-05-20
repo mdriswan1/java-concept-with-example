@@ -1,0 +1,12 @@
+package assesment.product;
+
+import java.util.ArrayList;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Category c1=new Category(new ArrayList<Product>());
+		c1.products.add(new Product("mobile", 15000));
+		c1.products.add(new Product("laptop", 50000));
+		
+	}
+}

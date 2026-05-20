@@ -1,0 +1,12 @@
+content_assist_disabled_computers=org.eclipse.jdt.ui.textProposalCategory\u0000org.eclipse.jdt.ui.javaPostfixProposalCategory\u0000org.eclipse.jdt.ui.javaAllProposalCategory\u0000org.eclipse.jdt.ui.javaTypeProposalCategory\u0000org.eclipse.jdt.ui.javaNoTypeProposalCategory\u0000org.eclipse.jdt.ui.javaChainProposalCategory\u0000
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="training.day6.A"><rhs name\="training.day6.A"/><rhs name\="training.day6.B"/></lhs><lhs name\="bank.BankCard"><rhs name\="bank.DebitCard"/><rhs name\="bank.CreditCard"/></lhs><lhs name\="bank.DebitCard"><rhs name\="bank.DebitCard"/></lhs><lhs name\="bank.CreditCard"><rhs name\="bank.CreditCard"/></lhs><lhs name\="com.bank.Account"><rhs name\="com.bank.CurrentAccount"/><rhs name\="com.bank.SavingAccount"/></lhs><lhs name\="com.bank.Banking"><rhs name\="com.bank.CurrentAccount"/><rhs name\="com.bank.SavingAccount"/></lhs><lhs name\="com.bank.CurrentAccount"><rhs name\="com.bank.CurrentAccount"/></lhs><lhs name\="com.bank.SavingAccount"><rhs name\="com.bank.SavingAccount"/></lhs><lhs name\="task.Employee"><rhs name\="task.PermanentEmployee"/><rhs name\="task.ContractEmployee"/><rhs name\="task.Manager"/></lhs><lhs name\="task.PermanentEmployee"><rhs name\="task.PermanentEmployee"/></lhs><lhs name\="task.ContractEmployee"><rhs name\="task.ContractEmployee"/></lhs><lhs name\="task.Manager"><rhs name\="task.Manager"/></lhs><lhs name\="task.EmployeeUtility"><rhs name\="task.EmployeeUtility"/></lhs></history>
+content_assist_number_of_computers=20
+content_assist_proposals_background=255,255,255
+content_assist_proposals_foreground=0,0,0
+eclipse.preferences.version=1
+markOccurrences=false
+org.eclipse.jdt.ui.formatterprofiles.version=23
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true

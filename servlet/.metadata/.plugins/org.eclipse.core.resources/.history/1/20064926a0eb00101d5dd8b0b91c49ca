@@ -1,0 +1,29 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div style="background-color: #f0f0f0"; padding:15px>
+	<p align="center"><%= application.getInitParameter("appName") %> </p>
+		<nav style="margin-top: 10px">
+			<a href="about.jsp" style="margin-right: 15px;">about us</a>
+			<!-- PRODUCTS DROPDOWN -->
+        <div class="dropdown">
+            <a href="#" class="dropbtn">Products ▾</a>
+            <div class="dropdown-content">
+                <a href="#" onclick="loadProducts(); return false;">All Products</a>
+                <a href="<%= request.getContextPath() %>/common/product_details.jsp"> Product Detail </a>
+                <a href="<%= request.getContextPath() %>/common/add_product.jsp">Add Product</a>
+            </div>
+        </div>
+<!-- DROPDOWN STYLES -->
+		</nav>
+		<a href="logout">logout</a>
+		
+	</div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+package functionalprog.basic;
+
+public class CreateLamdaExpression {
+	public static void main(String[] args) {
+		
+		Runnable blockCode=()->System.out.println("block of code");
+		Thread t=new Thread(new Runnable() {
+			public void run() {
+				System.out.println("running in  annoymous class");
+			}
+		});
+		t.start();
+		
+		
+		Thread t2=new Thread(()->System.out.println("running in lamda expression"));
+		t2.start();
+		Thread t3=new Thread(blockCode);
+		t3.start();
+	}
+}

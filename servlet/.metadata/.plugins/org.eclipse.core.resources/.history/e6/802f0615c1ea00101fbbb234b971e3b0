@@ -1,0 +1,13 @@
+package com.service;
+
+import com.db.CreateNewUser;
+
+public class SignupService {
+	public boolean signup(String username,String password,String fullname) {
+		password 
+		CreateNewUser cn=new CreateNewUser();
+		
+		return cn.registerUser(username, password, fullname);
+		
+	}
+}

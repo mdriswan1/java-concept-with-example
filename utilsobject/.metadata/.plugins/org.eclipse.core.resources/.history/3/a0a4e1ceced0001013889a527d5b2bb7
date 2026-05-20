@@ -1,0 +1,87 @@
+package packagetime;
+
+import java.time.DayOfWeek;
+import java.time.Duration;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+import java.time.Period;
+import java.time.ZoneId;
+import java.time.ZonedDateTime;
+import java.time.format.DateTimeFormatter;
+import java.time.format.TextStyle;
+import java.time.temporal.TemporalAdjuster;
+import java.time.temporal.TemporalAdjusters;
+import java.time.temporal.TemporalField;
+import java.util.Locale;
+
+public class ModernDateTime {
+	public static void main(String[] args) {
+		LocalDate today = LocalDate.now();
+		System.out.println("today's date " + today);
+		LocalDate birthday = LocalDate.of(2002, 10, 13);
+
+		System.out.println(birthday);
+		Period dateOf = Period.between(today, birthday);
+		System.out.println("date difference " + dateOf.getYears() + "years " + dateOf.getMonths() + "months "
+				+ dateOf.getDays() + " days");
+		
+		
+		LocalTime timeNow=LocalTime.now();
+		System.out.println("\ncurrent Time : "+timeNow);
+		
+		LocalTime end=LocalTime.of(18, 15);
+		Duration working =Duration.between(timeNow, end);
+		
+		
+		System.out.println("\nWorking hours: "+working.toHours() +" hours "+(working.toMinutes()%60 )+" minutes");
+
+		
+		
+		LocalDateTime currentDateTime=LocalDateTime.now();
+		System.out.println("\ncurrent Date & time "+currentDateTime);
+		
+		Instant now=Instant.now();
+		System.out.println("now  "+now);
+		
+		LocalDate nextMonday=LocalDate.now().with(TemporalAdjusters.next(DayOfWeek.MONDAY));
+		System.out.println("nextMOnday "+nextMonday);
+		LocalDate nextMondayFirstDay=LocalDate.now().with(TemporalAdjusters.firstDayOfMonth());
+		System.out.println("nextMonthFirstDay "+nextMondayFirstDay);
+		LocalDate firstSundayOfMonth=LocalDate.now().with(TemporalAdjusters.firstInMonth(DayOfWeek.SUNDAY));
+		System.out.println("firstsundayofmonth "+firstSundayOfMonth);
+				
+		String []zones= {
+				"Asia/Kolkata",
+				"America/New_York",
+				"America/Los_Angeles",
+				"Europe/London",
+				"Australia/Sydney"
+		};
+		
+		
+		DateTimeFormatter formatter=DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss z");
+	
+		
+		for(String zone:zones) {
+			ZoneId zoneid=ZoneId.of(zone);
+			ZonedDateTime zdt=ZonedDateTime.now(zoneid);
+			System.out.println("\n=== timezone: "+zone +" ====");
+			System.out.println("Id  : "+zoneid.getId());
+			System.out.println("display Name : "+zoneid.getDisplayName(TextStyle.FULL, Locale.ENGLISH));
+			
+			
+			int totalseconds=zoneid.getRules().getOffset(zdt.toInstant()).getTotalSeconds();
+			int hours=totalseconds/3600;
+			int minute=Math.abs((totalseconds%3600)/60);
+			
+			System.out.println("raw offset: utc "+String.format("%d:%02d", hours,minute));
+			
+			
+			System.out.println("\n "+zoneid.getRules());
+			
+			
+		}
+	}
+}

@@ -1,0 +1,38 @@
+package task.combining;
+
+public class AppSetting {
+	private String theme;
+	private String fontSize;
+	private String language;
+	
+	
+	
+	public static class Builder{
+		private String theme;
+		private String fontSize;
+		private String language;
+		public Builder() {
+			
+		}
+		
+		public Builder theme(String theme) {
+			this.theme=theme;
+			return this;
+		}
+		
+		public Builder fontSize(String fontSize) {
+			this.fontSize=fontSize;
+			return this;
+		}
+		
+		public Builder language(String language) {
+			this.language=language;
+			return this;
+		}
+		
+		public AppSetting build() {
+			return new AppSetting();
+		}
+		
+	}
+}

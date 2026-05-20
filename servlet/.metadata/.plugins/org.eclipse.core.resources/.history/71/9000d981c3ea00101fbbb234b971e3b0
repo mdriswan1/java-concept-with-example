@@ -1,0 +1,12 @@
+package com.service;
+
+import java.sql.SQLException;
+
+import com.db.Login;
+
+public class LoginService {
+	public static boolean validate(String username,String password) throws ClassNotFoundException, SQLException {
+		
+		return Login.checkLogin(username, password);
+	}
+}

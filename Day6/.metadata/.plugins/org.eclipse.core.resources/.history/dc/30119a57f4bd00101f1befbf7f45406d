@@ -1,0 +1,5 @@
+package training.day6;
+
+public sealed class A permits B,C{
+	
+}

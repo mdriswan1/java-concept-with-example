@@ -1,0 +1,11 @@
+package com.service;
+
+import com.db.Login;
+
+public class LoginService {
+	public static boolean validate(String username,String password) {
+		if(Login.checkLogin(username, password)) {
+			
+		}
+	}
+}

@@ -1,0 +1,11 @@
+package training9.builder;
+
+public class Example {
+	public static void main(String[] args) {
+		method1();
+	}
+	
+	public static void method1() {
+		System.out.println(10/0);
+	}
+}

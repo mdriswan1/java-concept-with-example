@@ -1,0 +1,15 @@
+package taskday2;
+
+public class Wrapper {
+	public static void main(String[] args) {
+		Integer a=10;
+		Byte b=18;
+		Double c=2.8;
+		double mul=a*c;
+		int add=a+b;
+		System.out.println(a==add);
+		}
+
+	
+	
+}

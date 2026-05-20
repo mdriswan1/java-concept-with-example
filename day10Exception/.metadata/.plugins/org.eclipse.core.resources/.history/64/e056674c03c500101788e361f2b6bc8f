@@ -1,0 +1,21 @@
+package exception.custom;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+
+
+public class MainClass {
+	private static final Logger logger=LogManager.getLogger(AgeValidate.class);
+	public static void main(String[] args) throws InvalidException {
+		logger.trace("starting the processing of user input for validation");
+		AgeValidate val=new AgeValidate();
+		try {
+			val.registerVote("riswan", 17);
+			
+		}catch (InvalidAgeException e) {
+			System.out.println(e);
+			logger.error(e);
+		}
+	}
+}

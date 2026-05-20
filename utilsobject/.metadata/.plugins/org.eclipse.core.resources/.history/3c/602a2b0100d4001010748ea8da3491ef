@@ -1,0 +1,26 @@
+package set;
+
+import java.util.Comparator;
+import java.util.Set;
+import java.util.TreeSet;
+
+public class SortEmployeetreeSet {
+	public static void main(String[] args) {
+		Comparator<Employee> employee_sort=new Comparator<Employee>() {
+			
+			@Override
+			public int compare(Employee o1, Employee o2) {
+				// TODO Auto-generated method stub
+				return o1.getName().Compare(o2.getName());
+			}
+		};
+		
+		
+		Set<Employee> employee=new TreeSet<Employee>();
+		employee.add(new Employee("arun",45));
+		employee.add(new Employee("bala",18));
+		employee.add(new Employee("charan",54));
+		employee.add(new Employee("esha",18));
+		System.out.println(employee);
+	}
+}

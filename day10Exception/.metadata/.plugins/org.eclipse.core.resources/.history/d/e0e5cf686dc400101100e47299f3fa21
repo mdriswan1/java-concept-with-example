@@ -1,0 +1,8 @@
+package assesment.product;
+
+import java.util.List;
+
+public class Catalog {
+	private List<Category> category;
+	
+}

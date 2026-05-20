@@ -1,0 +1,15 @@
+package task.combining;
+
+public class AppSetting {
+	private String theme;
+	private String fontSize;
+	private String language;
+	
+	
+	
+	public static class Builder{
+		private String theme;
+		private String fontSize;
+		private String language;
+	}
+}

@@ -1,0 +1,24 @@
+package transport;
+
+public class TransportFactory {
+	
+	
+	TransportFactory tp;
+	
+	public static Transport gettransport(String type) {
+		try {
+			try {
+				if(tp==null) {
+					
+				}
+			} catch (Exception e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return null;
+	}
+}

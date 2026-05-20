@@ -1,0 +1,13 @@
+package task.realworld;
+
+public class Room {
+	private int roomno;
+	private String type;
+	public Room(int roomno, String type) {
+		super();
+		this.roomno = roomno;
+		this.type = type;
+	}
+	
+	
+}

@@ -1,0 +1,10 @@
+package com.util;
+
+public class Product {
+	private String id;
+	private String name;
+	private double price;
+	private boolean available;
+	
+	
+}
